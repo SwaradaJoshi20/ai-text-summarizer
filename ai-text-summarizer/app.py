@@ -5,7 +5,7 @@ import openai
 import pandas as pd
 from datetime import datetime
 
-# --- Config ---
+# Config 
 OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
 if not OPENAI_API_KEY:
     st.sidebar.error("Set the OPENAI_API_KEY environment variable before running this app.")
@@ -13,7 +13,7 @@ openai.api_key = OPENAI_API_KEY
 
 st.set_page_config(page_title="AI Text Summarizer", layout="wide")
 
-st.title("🧠 AI Text Summarizer — Text-to-Insight Generator")
+st.title(" AI Text Summarizer — Text-to-Insight Generator")
 st.markdown("Paste text or upload a file, then generate a summary, extract key insights, and optionally change tone.")
 
 with st.sidebar:
@@ -29,7 +29,7 @@ with st.sidebar:
     show_word_count = st.checkbox("Show word & character count", value=True)
     save_history = st.checkbox("Save outputs to CSV", value=True)
 
-# Input area
+# Input 
 st.subheader("Input Text")
 input_method = st.radio("Input method", ("Paste text", "Upload file (.txt or .pdf)"))
 text_input = ""
